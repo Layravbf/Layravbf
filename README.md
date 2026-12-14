@@ -1,6 +1,6 @@
 ## Hi, I'm Layra,
 
-- 👩🏻‍💻Data Engineer at Efí Bank
+- 👩🏻‍💻Data Engineer at Bees
 - 🎓Bachelor of Computer Science - Ufla
 - 🪐Seeking to collaborate on Data Analytics and Data Engineering Projects 
 - :speech_balloon: Ask me about series, games, web, or literally anything!
